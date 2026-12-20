@@ -4,7 +4,6 @@ from io import StringIO
 import csv
 
 def generate_report(failed_attempts, failed_ips):
-    """Generate a CSV report of failed login activity."""
 
     with open("security_report.csv", "w", newline="") as file:
         writer = csv.writer(file)
