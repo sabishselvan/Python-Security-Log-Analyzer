@@ -27,5 +27,11 @@ def analyze_logs(filename):
     for user, count in failed_attempts.items():
         if count >= 3:
             print(user, "has repeated failed login attempts!")
+    print("\n===== SECURITY ALERTS =====")
 
+    for user, count in failed_attempts.items():
+      if count >= 3:
+        print(f"WARNING: {user} has {count} failed login attempts!")
+      else:
+        print(f"INFO: {user} activity is normal.")
 analyze_logs("sample_logs.txt")
