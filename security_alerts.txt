@@ -1,0 +1,2 @@
+2026-12-27 06:09:55.708711 - [HIGH ALERT] USER: testuser2 | Failed attempts: 5
+2026-12-27 06:09:55.708851 - [HIGH ALERT] IP ADDRESS: 192.168.1.70 | Failed attempts: 5
