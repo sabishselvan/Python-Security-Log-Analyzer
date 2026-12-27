@@ -50,14 +50,9 @@ def create_dashboard():
         f"Cybersecurity Dashboard | "
         f"Suspicious IPs: {len(suspicious_ips)}"
     )
-
     plt.tight_layout()
-
     plt.savefig("security_dashboard.png", dpi=150)
-
     print("\nDashboard generated: security_dashboard.png")
-
     plt.show()
-
 if __name__ == "__main__":
     create_dashboard()
