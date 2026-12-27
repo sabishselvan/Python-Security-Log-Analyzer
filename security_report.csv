@@ -1,0 +1,9 @@
+Type,User/IP,Failed Attempts,Status
+User,user3,3,NORMAL
+User,user5,2,NORMAL
+User,attacker,5,SUSPICIOUS
+User,testuser,5,SUSPICIOUS
+IP Address,192.168.1.20,3,NORMAL
+IP Address,192.168.1.30,2,NORMAL
+IP Address,192.168.1.50,5,SUSPICIOUS
+IP Address,192.168.1.60,5,SUSPICIOUS
